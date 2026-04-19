@@ -1,0 +1,488 @@
+
+-- Instances: 31 | Scripts: 8 | Modules: 0 | Tags: 0
+local G2L = {};
+
+-- StarterGui.TeleportButtonGUI
+G2L["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+G2L["1"]["SafeAreaCompatibility"] = Enum.SafeAreaCompatibility.None;
+G2L["1"]["IgnoreGuiInset"] = true;
+G2L["1"]["ScreenInsets"] = Enum.ScreenInsets.DeviceSafeInsets;
+G2L["1"]["ClipToDeviceSafeArea"] = false;
+G2L["1"]["Name"] = [[TeleportButtonGUI]];
+G2L["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+G2L["1"]["ResetOnSpawn"] = false;
+
+
+-- StarterGui.TeleportButtonGUI.Frame
+G2L["2"] = Instance.new("Frame", G2L["1"]);
+G2L["2"]["BorderSizePixel"] = 0;
+G2L["2"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["2"]["Size"] = UDim2.new(0, 238, 0, 495);
+G2L["2"]["Position"] = UDim2.new(0.29716, 0, 0.24212, 0);
+G2L["2"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+
+
+-- StarterGui.TeleportButtonGUI.Frame.LocalScript
+G2L["3"] = Instance.new("LocalScript", G2L["2"]);
+
+
+
+-- StarterGui.TeleportButtonGUI.Frame.Drag
+G2L["4"] = Instance.new("LocalScript", G2L["2"]);
+G2L["4"]["Name"] = [[Drag]];
+
+
+-- StarterGui.TeleportButtonGUI.Frame.ScrollingFrame
+G2L["5"] = Instance.new("ScrollingFrame", G2L["2"]);
+G2L["5"]["Active"] = true;
+G2L["5"]["ScrollingDirection"] = Enum.ScrollingDirection.Y;
+G2L["5"]["BorderSizePixel"] = 0;
+G2L["5"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 227);
+G2L["5"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
+G2L["5"]["Size"] = UDim2.new(0, 215, 0, 394);
+G2L["5"]["ScrollBarImageColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["5"]["Position"] = UDim2.new(0.04631, 0, 0.13741, 0);
+G2L["5"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+
+
+-- StarterGui.TeleportButtonGUI.Frame.ScrollingFrame.LocalScript
+G2L["6"] = Instance.new("LocalScript", G2L["5"]);
+
+
+
+-- StarterGui.TeleportButtonGUI.Frame.ScrollingFrame.PlayerButton
+G2L["7"] = Instance.new("TextButton", G2L["5"]);
+G2L["7"]["TextWrapped"] = true;
+G2L["7"]["BorderSizePixel"] = 0;
+G2L["7"]["TextSize"] = 14;
+G2L["7"]["TextScaled"] = true;
+G2L["7"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["7"]["BackgroundColor3"] = Color3.fromRGB(220, 240, 255);
+G2L["7"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["7"]["Size"] = UDim2.new(0, 203, 0, 50);
+G2L["7"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["7"]["Name"] = [[PlayerButton]];
+G2L["7"]["Visible"] = false;
+
+
+-- StarterGui.TeleportButtonGUI.Frame.ScrollingFrame.PlayerButton.UICorner
+G2L["8"] = Instance.new("UICorner", G2L["7"]);
+
+
+
+-- StarterGui.TeleportButtonGUI.Frame.ScrollingFrame.UIListLayout
+G2L["9"] = Instance.new("UIListLayout", G2L["5"]);
+G2L["9"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+
+
+-- StarterGui.TeleportButtonGUI.Frame.ScrollingFrame.UICorner
+G2L["a"] = Instance.new("UICorner", G2L["5"]);
+
+
+
+-- StarterGui.TeleportButtonGUI.Frame.UICorner
+G2L["b"] = Instance.new("UICorner", G2L["2"]);
+
+
+
+-- StarterGui.TeleportButtonGUI.Frame.TextLabel
+G2L["c"] = Instance.new("TextLabel", G2L["2"]);
+G2L["c"]["TextWrapped"] = true;
+G2L["c"]["BorderSizePixel"] = 0;
+G2L["c"]["TextSize"] = 14;
+G2L["c"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+G2L["c"]["TextScaled"] = true;
+G2L["c"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["c"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["c"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["c"]["Size"] = UDim2.new(0, 202, 0, 59);
+G2L["c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["c"]["Text"] = [[Teleport Player / TP]];
+G2L["c"]["Position"] = UDim2.new(0, 0, 0.01661, 0);
+
+
+-- StarterGui.TeleportButtonGUI.Frame.TextLabel.LocalScript
+G2L["d"] = Instance.new("LocalScript", G2L["c"]);
+
+
+
+-- StarterGui.TeleportButtonGUI.Frame.CloseButton
+G2L["e"] = Instance.new("TextButton", G2L["2"]);
+G2L["e"]["TextWrapped"] = true;
+G2L["e"]["BorderSizePixel"] = 0;
+G2L["e"]["TextSize"] = 14;
+G2L["e"]["TextScaled"] = true;
+G2L["e"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["e"]["BackgroundColor3"] = Color3.fromRGB(255, 0, 0);
+G2L["e"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["e"]["Size"] = UDim2.new(0, 29, 0, 40);
+G2L["e"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["e"]["Text"] = [[X]];
+G2L["e"]["Name"] = [[CloseButton]];
+G2L["e"]["Position"] = UDim2.new(0.9368, 0, 0, 0);
+
+
+-- StarterGui.TeleportButtonGUI.Frame.CloseButton.OpenCnfim
+G2L["f"] = Instance.new("LocalScript", G2L["e"]);
+G2L["f"]["Name"] = [[OpenCnfim]];
+
+
+-- StarterGui.TeleportButtonGUI.Frame.CloseButton.UICorner
+G2L["10"] = Instance.new("UICorner", G2L["e"]);
+
+
+
+-- StarterGui.TeleportButtonGUI.Frame.ConfirmFrame
+G2L["11"] = Instance.new("Frame", G2L["2"]);
+G2L["11"]["Visible"] = false;
+G2L["11"]["BorderSizePixel"] = 0;
+G2L["11"]["BackgroundColor3"] = Color3.fromRGB(228, 255, 227);
+G2L["11"]["Size"] = UDim2.new(0, 317, 0, 183);
+G2L["11"]["Position"] = UDim2.new(-0.16905, 0, 0.31011, 0);
+G2L["11"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["11"]["Name"] = [[ConfirmFrame]];
+
+
+-- StarterGui.TeleportButtonGUI.Frame.ConfirmFrame.Cnfirmclose
+G2L["12"] = Instance.new("LocalScript", G2L["11"]);
+G2L["12"]["Name"] = [[Cnfirmclose]];
+
+
+-- StarterGui.TeleportButtonGUI.Frame.ConfirmFrame.YesButton
+G2L["13"] = Instance.new("TextButton", G2L["11"]);
+G2L["13"]["TextWrapped"] = true;
+G2L["13"]["BorderSizePixel"] = 0;
+G2L["13"]["TextSize"] = 14;
+G2L["13"]["TextScaled"] = true;
+G2L["13"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["13"]["BackgroundColor3"] = Color3.fromRGB(255, 0, 0);
+G2L["13"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["13"]["Size"] = UDim2.new(0, 137, 0, 50);
+G2L["13"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["13"]["Text"] = [[Yes?]];
+G2L["13"]["Name"] = [[YesButton]];
+G2L["13"]["Position"] = UDim2.new(0.03785, 0, 0.63934, 0);
+
+
+-- StarterGui.TeleportButtonGUI.Frame.ConfirmFrame.YesButton.UICorner
+G2L["14"] = Instance.new("UICorner", G2L["13"]);
+
+
+
+-- StarterGui.TeleportButtonGUI.Frame.ConfirmFrame.NoButton
+G2L["15"] = Instance.new("TextButton", G2L["11"]);
+G2L["15"]["TextWrapped"] = true;
+G2L["15"]["BorderSizePixel"] = 0;
+G2L["15"]["TextSize"] = 14;
+G2L["15"]["TextScaled"] = true;
+G2L["15"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["15"]["BackgroundColor3"] = Color3.fromRGB(78, 255, 0);
+G2L["15"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["15"]["Size"] = UDim2.new(0, 151, 0, 50);
+G2L["15"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["15"]["Text"] = [[No]];
+G2L["15"]["Name"] = [[NoButton]];
+G2L["15"]["Position"] = UDim2.new(0.49527, 0, 0.63934, 0);
+
+
+-- StarterGui.TeleportButtonGUI.Frame.ConfirmFrame.NoButton.UICorner
+G2L["16"] = Instance.new("UICorner", G2L["15"]);
+
+
+
+-- StarterGui.TeleportButtonGUI.Frame.ConfirmFrame.UICorner
+G2L["17"] = Instance.new("UICorner", G2L["11"]);
+
+
+
+-- StarterGui.TeleportButtonGUI.Frame.ConfirmFrame.TextLabel
+G2L["18"] = Instance.new("TextLabel", G2L["11"]);
+G2L["18"]["TextWrapped"] = true;
+G2L["18"]["BorderSizePixel"] = 0;
+G2L["18"]["TextSize"] = 14;
+G2L["18"]["TextScaled"] = true;
+G2L["18"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["18"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["18"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["18"]["Size"] = UDim2.new(0, 287, 0, 76);
+G2L["18"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["18"]["Text"] = [[Who close yes or no?]];
+G2L["18"]["Position"] = UDim2.new(0.04101, 0, 0.15847, 0);
+
+
+-- StarterGui.TeleportButtonGUI.Frame.ConfirmFrame.TextLabel.UICorner
+G2L["19"] = Instance.new("UICorner", G2L["18"]);
+
+
+
+-- StarterGui.TeleportButtonGUI.Frame.TextLabel
+G2L["1a"] = Instance.new("TextLabel", G2L["2"]);
+G2L["1a"]["TextWrapped"] = true;
+G2L["1a"]["BorderSizePixel"] = 0;
+G2L["1a"]["TextSize"] = 14;
+G2L["1a"]["TextScaled"] = true;
+G2L["1a"]["BackgroundColor3"] = Color3.fromRGB(250, 255, 236);
+G2L["1a"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["1a"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1a"]["Size"] = UDim2.new(0, 151, 0, 21);
+G2L["1a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1a"]["Text"] = [[Made By FauzanFikriO]];
+G2L["1a"]["Position"] = UDim2.new(0.04622, 0, 0.95758, 0);
+
+
+-- StarterGui.TeleportButtonGUI.Frame.TextLabel.UICorner
+G2L["1b"] = Instance.new("UICorner", G2L["1a"]);
+
+
+
+-- StarterGui.TeleportButtonGUI.TextButton
+G2L["1c"] = Instance.new("TextButton", G2L["1"]);
+G2L["1c"]["TextWrapped"] = true;
+G2L["1c"]["BorderSizePixel"] = 0;
+G2L["1c"]["TextSize"] = 14;
+G2L["1c"]["TextScaled"] = true;
+G2L["1c"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1c"]["BackgroundColor3"] = Color3.fromRGB(227, 251, 255);
+G2L["1c"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["1c"]["Size"] = UDim2.new(0, 131, 0, 39);
+G2L["1c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1c"]["Text"] = [[TP GUI]];
+G2L["1c"]["Position"] = UDim2.new(0.3306, 0, 0.19294, 0);
+
+
+-- StarterGui.TeleportButtonGUI.TextButton.LocalScript
+G2L["1d"] = Instance.new("LocalScript", G2L["1c"]);
+
+
+
+-- StarterGui.TeleportButtonGUI.TextButton.UICorner
+G2L["1e"] = Instance.new("UICorner", G2L["1c"]);
+
+
+
+-- StarterGui.TeleportButtonGUI.TextButton.Drag
+G2L["1f"] = Instance.new("LocalScript", G2L["1c"]);
+G2L["1f"]["Name"] = [[Drag]];
+
+
+-- StarterGui.TeleportButtonGUI.Frame.LocalScript
+local function C_3()
+local script = G2L["3"];
+	local frame = script.Parent
+	
+	local hue = 0
+	
+	while true do
+		frame.BackgroundColor3 = Color3.fromHSV(hue, 1, 1)
+		hue = hue + 0.01
+	
+		if hue >= 1 then
+			hue = 0
+		end
+	
+		task.wait(0.05)
+	end
+	
+end;
+task.spawn(C_3);
+-- StarterGui.TeleportButtonGUI.Frame.Drag
+local function C_4()
+local script = G2L["4"];
+	local UserInputService = game:GetService("UserInputService")
+	
+	local gui = script.Parent
+	
+	local dragging
+	local dragInput
+	local dragStart
+	local startPos
+	
+	local function update(input)
+		local delta = input.Position - dragStart
+		gui.Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X, startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+	end
+	
+	gui.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			dragging = true
+			dragStart = input.Position
+			startPos = gui.Position
+			
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragging = false
+				end
+			end)
+		end
+	end)
+	
+	gui.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+			dragInput = input
+		end
+	end)
+	
+	UserInputService.InputChanged:Connect(function(input)
+		if input == dragInput and dragging then
+			update(input)
+		end
+	end)
+end;
+task.spawn(C_4);
+-- StarterGui.TeleportButtonGUI.Frame.ScrollingFrame.LocalScript
+local function C_6()
+local script = G2L["6"];
+	local players = game:GetService("Players")
+	local frame = script.Parent
+	local template = frame:WaitForChild("PlayerButton")
+	
+	-- Function to create a button
+	local function createButton(player)
+		local button = template:Clone()
+		button.Visible = true
+		button.Text = player.Name
+		button.Parent = frame
+	
+		button.MouseButton1Click:Connect(function()
+			print("Clicked:", player.Name)
+	
+			-- Example: teleport to that player
+			local localPlayer = players.LocalPlayer
+			local char = localPlayer.Character or localPlayer.CharacterAdded:Wait()
+			local targetChar = player.Character
+	
+			if targetChar and targetChar:FindFirstChild("HumanoidRootPart") then
+				char:WaitForChild("HumanoidRootPart").CFrame =
+					targetChar.HumanoidRootPart.CFrame
+			end
+		end)
+	end
+	
+	-- Add existing players
+	for _, player in pairs(players:GetPlayers()) do
+		createButton(player)
+	end
+	
+	-- When player joins
+	players.PlayerAdded:Connect(createButton)
+	
+	-- When player leaves
+	players.PlayerRemoving:Connect(function(player)
+		for _, child in pairs(frame:GetChildren()) do
+			if child:IsA("TextButton") and child.Text == player.Name then
+				child:Destroy()
+			end
+		end
+	end)
+end;
+task.spawn(C_6);
+-- StarterGui.TeleportButtonGUI.Frame.TextLabel.LocalScript
+local function C_d()
+local script = G2L["d"];
+	local frame = script.Parent
+	
+	local hue = 0
+	
+	while true do
+		frame.BackgroundColor3 = Color3.fromHSV(hue, 1, 1)
+		hue = hue + 0.01
+	
+		if hue >= 1 then
+			hue = 0
+		end
+	
+		task.wait(0.05)
+	end
+	
+end;
+task.spawn(C_d);
+-- StarterGui.TeleportButtonGUI.Frame.CloseButton.OpenCnfim
+local function C_f()
+local script = G2L["f"];
+	local closeButton = script.Parent
+	local confirmFrame = script.Parent.Parent:WaitForChild("ConfirmFrame")
+	
+	closeButton.MouseButton1Click:Connect(function()
+		confirmFrame.Visible = true
+	end)
+	
+end;
+task.spawn(C_f);
+-- StarterGui.TeleportButtonGUI.Frame.ConfirmFrame.Cnfirmclose
+local function C_12()
+local script = G2L["12"];
+	local frame = script.Parent
+	local TeleportButtonGUI = script.Parent.Parent.Parent
+	local yesButton = frame:WaitForChild("YesButton")
+	local noButton = frame:WaitForChild("NoButton")
+	
+	
+	-- YES: close without saving
+	yesButton.MouseButton1Click:Connect(function()
+		TeleportButtonGUI:Destroy()
+	end)
+	
+	-- NO: cancel
+	noButton.MouseButton1Click:Connect(function()
+		frame.Visible = false
+	end)
+	
+end;
+task.spawn(C_12);
+-- StarterGui.TeleportButtonGUI.TextButton.LocalScript
+local function C_1d()
+local script = G2L["1d"];
+	local button = script.Parent
+	local frame = script.Parent.Parent:WaitForChild("Frame")
+	
+	button.MouseButton1Click:Connect(function()
+		frame.Visible = not frame.Visible
+	end)
+end;
+task.spawn(C_1d);
+-- StarterGui.TeleportButtonGUI.TextButton.Drag
+local function C_1f()
+local script = G2L["1f"];
+	local UserInputService = game:GetService("UserInputService")
+	
+	local gui = script.Parent
+	
+	local dragging
+	local dragInput
+	local dragStart
+	local startPos
+	
+	local function update(input)
+		local delta = input.Position - dragStart
+		gui.Position = UDim2.new(startPos.X.Scale, startPos.X.Offset + delta.X, startPos.Y.Scale, startPos.Y.Offset + delta.Y)
+	end
+	
+	gui.InputBegan:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseButton1 or input.UserInputType == Enum.UserInputType.Touch then
+			dragging = true
+			dragStart = input.Position
+			startPos = gui.Position
+			
+			input.Changed:Connect(function()
+				if input.UserInputState == Enum.UserInputState.End then
+					dragging = false
+				end
+			end)
+		end
+	end)
+	
+	gui.InputChanged:Connect(function(input)
+		if input.UserInputType == Enum.UserInputType.MouseMovement or input.UserInputType == Enum.UserInputType.Touch then
+			dragInput = input
+		end
+	end)
+	
+	UserInputService.InputChanged:Connect(function(input)
+		if input == dragInput and dragging then
+			update(input)
+		end
+	end)
+end;
+task.spawn(C_1f);
+
+return G2L["1"], require;
